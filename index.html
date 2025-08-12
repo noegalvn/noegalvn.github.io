@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Portafolio de Fotos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Galería</a></li>
+                <li><a href="sobre-mi.html">Sobre Mí</a></li>
+                <!--Añadir mas enlaces proximamente-->
+            </ul>
+        </nav>
+    </header>
+    <h1>Mis Aventuras en la Naturaleza</h1>
+    <a href="sobre-mi.html"> <button>Conoce más sobre mí</button></a>
+    <div class="galeria">
+        <div>
+         <img src="imagenes/fot10.jpg" alt="foto del sendero que lleva a la playa">
+         <p>Esta es una foto que tome en la mañana caminando por el bosque</p>
+        </div>
+    <div>   
+     <img src="imagenes/foto5.jpg" alt="foto en el sendero del bosque"> 
+     <p>Esta foto tome cuando iba caminando en el sendero</p>
+    </div> 
+    <div>
+     <img src="imagenes/foto7.jpg" alt="Foto que tome a la playa"> 
+     <p>Esta foto la tome arriba del monte justo antes de bajar a la playa</p>
+    </div> 
+  </div> 
+  
+  <div class="seccion-filosofia">
+    <h2> Mi filosofía de la Fotografía</h2>
+    <p>Para mí, la fotografía de la naturaleza es más que solo capturar imágenes. Es una forma de conectar con el mundo que nos rodea y encontrar la belleza en lo detalles más pequeños. Cada foto es un momento de paz que quiero compartir con los demás.</p>
+  </div>
+
+  <div class="formulario-contacto">
+    <h2>Contáctame</h2>
+    <form action="/enviar" method="post">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea type="mensaje" id="mensaje" name="mensaje" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+  </div>
+</body>
+<footer>
+    <p>&copy; 2025 Mis Aventuras en la Naturaleza. Todos los derechos reservado.</p>
+    <!--Añadir iconos de redes sociales-->
+</footer>
+</html>
